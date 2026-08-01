@@ -68,7 +68,7 @@ only for tick marks, section labels, step numbers and interactive states.
 
 ## Things to change before this goes live
 
-- `contact@rostormic.com` appears in four places in `index.html` (top bar,
+- `AshleyStrom@rostormic.com` appears in four places in `index.html` (top bar,
   hero call to action, contact section, and the `mailto:` links). Confirm the
   mailbox exists and receives mail before publishing.
 - `Rostormic LLC` appears in the hero meta row and the footer. Confirm it
